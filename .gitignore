@@ -12,3 +12,7 @@ reports/*.txt
 
 # Python cache
 __pycache__/
+
+# Editor backup files
+*.save
+*.save.*

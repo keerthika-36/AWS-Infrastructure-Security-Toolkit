@@ -1,4 +1,6 @@
-# AWS credentials and secrets
+# Editor backup files
+*.save
+*.save.*# AWS credentials and secrets
 .env
 .env.*
 .aws/
