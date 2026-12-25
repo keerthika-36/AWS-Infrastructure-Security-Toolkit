@@ -1,0 +1,14 @@
+# AWS credentials and secrets
+.env
+.env.*
+.aws/
+credentials
+*.pem
+*.key
+
+# Logs and generated reports
+logs/*.log
+reports/*.txt
+
+# Python cache
+__pycache__/
